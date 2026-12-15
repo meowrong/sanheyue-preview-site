@@ -1,0 +1,22 @@
+[33mcfbe978[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m update layout
+ app/layout.tsx                                     |    2 [32m+[m[31m-[m
+ components/about-section.tsx                       |    2 [32m+[m[31m-[m
+ components/hero-section.tsx                        |    2 [32m+[m[31m-[m
+ github-pages-upload/hero-japanese.html             | 5505 [31m--------------------[m
+ github-pages-upload/index.html                     | 2410 [31m---------[m
+ github-pages-upload/preview.html                   | 2410 [31m---------[m
+ hero-japanese.html                                 | 5505 [31m--------------------[m
+ index.html                                         | 2410 [31m---------[m
+ new-progress-preview/app/layout.tsx                |    2 [32m+[m[31m-[m
+ new-progress-preview/components/about-section.tsx  |    2 [32m+[m[31m-[m
+ new-progress-preview/components/hero-section.tsx   |    2 [32m+[m[31m-[m
+ new-progress-preview/hero-japanese.html            | 2072 [32m+++++++[m[31m-[m
+ new-progress-preview/index.html                    | 2410 [31m---------[m
+ new-progress-preview/preview.html                  | 2410 [31m---------[m
+ .../images/gallery/island-evening-lamp-01.jpg      |  Bin [31m5388171[m -> [32m0[m bytes
+ preview.html                                       | 2410 [31m---------[m
+ 16 files changed, 1855 insertions(+), 25699 deletions(-)
+[33maf954f6[m Update booked calendar
+ github-pages-upload/sanheyue-booked-dates.ics | 170 [32m+++++++++++++[m[31m-------------[m
+ sanheyue-booked-dates.ics                     | 170 [32m+++++++++++++[m[31m-------------[m
+ 2 files changed, 170 insertions(+), 170 deletions(-)
