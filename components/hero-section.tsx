@@ -9,7 +9,7 @@ export function HeroSection() {
           彡禾悅
         </h1>
         <p className="text-sm md:text-base tracking-[0.28em] text-foreground/55">
-          小琉球包棟民宿・12 人專屬包棟
+          小琉球三合院民宿・微包棟 2–8 人｜整棟包棟 9–16 人
         </p>
       </div>
 

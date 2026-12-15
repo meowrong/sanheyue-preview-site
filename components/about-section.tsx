@@ -69,7 +69,7 @@ export function AboutSection() {
               專屬您的海島時光
             </h2>
             <p className="text-sm md:text-base text-white/90 leading-relaxed tracking-wide">
-              彡禾悅提供完整的包棟服務，最多可容納 12 位貴賓。無論是家族聚會、好友旅行或是特別的慶祝活動，我們都能為您打造一段難忘的回憶。
+              彡禾悅提供 2–8 人微包棟與 9–16 人整棟包棟，兩種方案皆為獨立專屬空間；微包棟於連續假日及小琉球迎王祭期間除外。無論是家族聚會或好友旅行，都能自在相聚。
             </p>
           </div>
         </div>

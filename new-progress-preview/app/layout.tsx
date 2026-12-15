@@ -16,7 +16,7 @@ const geist = Geist({
 
 export const metadata: Metadata = {
   title: '彡禾悅 | 小琉球包棟民宿',
-  description: '傳統三合院的新生，專屬 12 人的復古靜謐時光。你的海島私領域。',
+  description: '小琉球三合院民宿，提供 2–8 人微包棟與 9–16 人整棟包棟。微包棟全年適用，連續假日及小琉球迎王祭期間除外。',
   generator: 'v0.app',
   keywords: ['小琉球', '包棟民宿', '三合院', '寵物友善', '彡禾悅'],
   icons: {
